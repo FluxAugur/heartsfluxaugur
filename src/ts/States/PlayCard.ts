@@ -5,8 +5,8 @@ import { Game } from "../Game";
  * onEnteringState, onLeavingState and onPlayerActivationChange are predefined names that will be called by the framework.
  * When executing code in this state, you can access the args using this.args
  */
-export class PlayerTurn {
-    public args: PlayerTurnArgs;
+export class PlayCard {
+    public args: PlayCardArgs;
     
     constructor(private game: Game, private bga: Bga<EmptyGamePlayer, EmptyGameGamedatas>) {
     }
@@ -14,7 +14,7 @@ export class PlayerTurn {
     /**
      * This method is called each time we are entering the game state. You can use this method to perform some user interface changes at this moment.
      */
-    onEnteringState(args: PlayerTurnArgs, isCurrentPlayerActive: boolean) {
+    onEnteringState(args: PlayCardArgs, isCurrentPlayerActive: boolean) {
         this.bga.statusBar.setTitle(isCurrentPlayerActive ? 
             _('${you} must play a card or pass') :
             _('${actplayer} must play a card or pass')
@@ -35,7 +35,7 @@ export class PlayerTurn {
     /**
      * This method is called each time we are leaving the game state. You can use this method to perform some user interface changes at this moment.
      */
-    onLeavingState(args: PlayerTurnArgs, isCurrentPlayerActive: boolean) {
+    onLeavingState(args: PlayCardArgs, isCurrentPlayerActive: boolean) {
     }
 
     /**
@@ -43,7 +43,7 @@ export class PlayerTurn {
      * on MULTIPLE_ACTIVE_PLAYER states, you may want to call this function in onEnteringState using `this.onPlayerActivationChange(args, isCurrentPlayerActive)` at the end of onEnteringState.
      * If your state is not a MULTIPLE_ACTIVE_PLAYER one, you can delete this function.
      */
-    onPlayerActivationChange(args: PlayerTurnArgs, isCurrentPlayerActive: boolean) {
+    onPlayerActivationChange(args: PlayCardArgs, isCurrentPlayerActive: boolean) {
     }
 
     

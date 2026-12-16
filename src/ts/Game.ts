@@ -1,18 +1,18 @@
-import { PlayerTurn } from "./States/PlayerTurn";
+import { PlayerTurn } from "./States/PlayCard";
 
 export class Game {
     public bga: Bga<HeartsFluxAugurPlayer, HeartsFluxAugurGamedatas>;
     private gamedatas: HeartsFluxAugurGamedatas;
 
-    private playerTurn: PlayerTurn;
+    private playCard: PlayCard;
 
     constructor(bga: Bga<HeartsFluxAugurPlayer, HeartsFluxAugurGamedatas>) {
         console.log('heartsfluxaugur constructor');
         this.bga = bga;
 
         // Declare the State classes
-        this.playerTurn = new PlayerTurn(this, bga);
-        this.bga.states.register('PlayerTurn', this.playerTurn);
+        this.playCard = new PlayCard(this, bga);
+        this.bga.states.register('PlayCard', this.playCard);
 
         // Uncomment the next line to show debug informations about state changes in the console. Remove before going to production!
         // this.bga.states.logger = console.log;
