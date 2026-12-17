@@ -24,7 +24,7 @@ class PlayCard extends GameState
     /**
      * Game state arguments, example content.
      *
-     * This method returns some additional information that is very specific to the `PlayerTurn` game state.
+     * This method returns some additional information that is very specific to the `PlayCard` game state.
      */
     public function getArgs(): array
     {

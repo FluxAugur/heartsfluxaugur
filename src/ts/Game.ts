@@ -1,4 +1,4 @@
-import { PlayerTurn } from "./States/PlayCard";
+import { PlayCard } from "./States/PlayCard";
 
 export class Game {
     public bga: Bga<HeartsFluxAugurPlayer, HeartsFluxAugurGamedatas>;

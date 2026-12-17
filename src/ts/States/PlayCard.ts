@@ -21,7 +21,7 @@ export class PlayCard {
         );
       
         if (isCurrentPlayerActive) {
-            const playableCardsIds = args.playableCardsIds; // returned by the PlayerTurn::getArgs
+            const playableCardsIds = args.playableCardsIds; // returned by the PlayCard::getArgs
 
             // Add test action buttons in the action status bar, simulating a card click:
             playableCardsIds.forEach(

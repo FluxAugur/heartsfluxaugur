@@ -11,7 +11,7 @@ interface HeartsFluxAugurGamedatas extends Gamedatas<HeartsFluxAugurPlayer> {
 /*
  * Describe here the types for your state args
  */
-interface PlayerTurnArgs {
+interface PlayCardArgs {
     playableCardsIds: number[];
 }
    
